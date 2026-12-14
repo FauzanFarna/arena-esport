@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <meta
+    name="description"
+    content="Daftar turnamen, pertandingan, dan peserta Arena Esports."
+  >
+  <title>Arena Esports | Turnamen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="turnamen">
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html" aria-label="Arena Esports">
+        <img src="images/arena-mark.svg" alt="" class="brand-mark">
+        <span class="brand-text">
+          <strong>Arena Esports</strong>
+          <small>Pusat Turnamen Digital</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+        aria-controls="menu-utama"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="menu-utama" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link active" href="tournament.html">Turnamen</a>
+        <a class="nav-link" href="#jadwal">Jadwal</a>
+        <a class="nav-link" href="#peserta">Peserta</a>
+        <a class="nav-button" href="register.html">Pendaftaran Tim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="page-hero">
+      <div class="shell page-hero-shell">
+        <div class="page-hero-copy">
+          <p class="kicker">DAFTAR KOMPETISI</p>
+          <h1>Semua turnamen dalam satu <span>panggung</span></h1>
+          <p>
+            Gunakan pencarian dan filter untuk menemukan turnamen yang sesuai
+            dengan game serta status pendaftarannya.
+          </p>
+        </div>
+
+        <div class="page-hero-panel">
+          <span class="mono-label">PUSAT DATA TURNAMEN</span>
+          <strong id="jumlah-turnamen">0 KOMPETISI</strong>
+          <small>Filter berdasarkan game dan status.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section-block">
+      <div class="filter-panel">
+        <label class="filter-group filter-search" for="cari-turnamen">
+          <span>Cari Turnamen</span>
+          <input
+            id="cari-turnamen"
+            type="search"
+            placeholder="Cari nama turnamen atau game..."
+            autocomplete="off"
+          >
+        </label>
+
+        <label class="filter-group" for="filter-game">
+          <span>Kategori Game</span>
+          <select id="filter-game">
+            <option value="semua">Semua game</option>
+            <option value="Mobile Legends">Mobile Legends</option>
+            <option value="Valorant">Valorant</option>
+            <option value="PUBG Mobile">PUBG Mobile</option>
+            <option value="Free Fire">Free Fire</option>
+          </select>
+        </label>
+
+        <label class="filter-group" for="filter-status">
+          <span>Status Pendaftaran</span>
+          <select id="filter-status">
+            <option value="semua">Semua status</option>
+            <option value="Dibuka">Pendaftaran dibuka</option>
+            <option value="Segera">Segera dibuka</option>
+          </select>
+        </label>
+
+        <button class="button button-secondary" id="reset-filter" type="button">
+          Atur Ulang
+        </button>
+      </div>
+
+      <div class="tournament-card-grid" id="daftar-turnamen" aria-live="polite">
+        <p class="loading-card">Memuat turnamen...</p>
+      </div>
+    </section>
+
+    <section class="shell section-block" id="jadwal">
+      <div class="section-head">
+        <div>
+          <p class="kicker">JADWAL PERTANDINGAN</p>
+          <h2>Agenda laga yang akan <span>berjalan</span></h2>
+        </div>
+      </div>
+
+      <div class="schedule-board">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Tanggal</th>
+              <th>Pertandingan</th>
+              <th>Game</th>
+              <th>Tahap</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="daftar-jadwal">
+            <tr>
+              <td colspan="5">Memuat jadwal pertandingan...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="shell section-block" id="peserta">
+      <div class="section-head">
+        <div>
+          <p class="kicker">PESERTA TERDAFTAR</p>
+          <h2>Tim yang sudah masuk ke <span>arena</span></h2>
+        </div>
+        <span class="mono-counter" id="jumlah-peserta">0 TIM TERDAFTAR</span>
+      </div>
+
+      <div class="participants-card">
+        <div class="participants-head">
+          <p>
+            Data peserta diambil dari LocalStorage browser yang digunakan untuk
+            pendaftaran.
+          </p>
+          <a class="button button-primary" href="register.html">
+            Tambah Tim
+          </a>
+        </div>
+
+        <div class="participants-list" id="daftar-peserta" aria-live="polite">
+          <div class="empty-state">
+            <strong>Belum ada tim terdaftar</strong>
+            <p>Tim yang berhasil mendaftar akan tampil di bagian ini.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <img src="images/arena-mark.svg" alt="" class="brand-mark">
+          <span class="brand-text">
+            <strong>Arena Esports</strong>
+            <small>Pusat Turnamen Digital</small>
+          </span>
+        </a>
+        <p class="footer-text">
+          Informasi turnamen, jadwal pertandingan, dan pendaftaran tim
+          esports dalam satu website.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigasi</h3>
+        <a href="index.html">Beranda</a>
+        <a href="tournament.html">Turnamen</a>
+        <a href="register.html">Pendaftaran Tim</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Keterangan</h3>
+        <span class="mono-label">Fitur memakai JavaScript dan LocalStorage.</span>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© 2026 Arena Esports</span>
+    </div>
+  </footer>
+</body>
+</html>

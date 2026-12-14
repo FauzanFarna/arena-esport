@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#17132F"/>
+      <stop offset="100%" stop-color="#0D1024"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7138D8"/>
+      <stop offset="100%" stop-color="#A56BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="485" cy="95" r="88" fill="#7138D8" opacity="0.18"/>
+  <circle cx="120" cy="320" r="112" fill="#A56BFF" opacity="0.12"/>
+  <rect
+    x="56"
+    y="60"
+    width="528"
+    height="300"
+    rx="28"
+    fill="none"
+    stroke="#B98DFF"
+    stroke-opacity="0.35"
+  />
+  <rect
+    x="130"
+    y="125"
+    width="380"
+    height="145"
+    rx="24"
+    fill="none"
+    stroke="url(#glow)"
+    stroke-width="3"
+  />
+  <path
+    d="M182 308c28-38 60-58 96-58s68 20 96 58"
+    fill="none"
+    stroke="#F5F0FF"
+    stroke-opacity="0.5"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M284 125 250 270"
+    stroke="#F5F0FF"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M356 125 390 270"
+    stroke="#F5F0FF"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <circle cx="320" cy="88" r="30" fill="url(#glow)" opacity="0.95"/>
+  <path
+    d="M310 88h20"
+    stroke="#F5F0FF"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M320 78v20"
+    stroke="#F5F0FF"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <text
+    x="66"
+    y="102"
+    fill="#D8B9FF"
+    font-size="18"
+    font-family="Inter, Arial, sans-serif"
+  >
+    Arena Esports
+  </text>
+  <text
+    x="66"
+    y="126"
+    fill="#B8A0E8"
+    font-size="13"
+    font-family="Inter, Arial, sans-serif"
+  >
+    Pusat turnamen kompetitif
+  </text>
+</svg>

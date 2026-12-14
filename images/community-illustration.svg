@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360">
+  <defs>
+    <linearGradient id="cg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7138D8"/>
+      <stop offset="100%" stop-color="#A56BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="360" rx="28" fill="#121028"/>
+  <circle cx="374" cy="86" r="74" fill="#A56BFF" opacity="0.14"/>
+  <circle cx="126" cy="272" r="96" fill="#7138D8" opacity="0.12"/>
+  <rect
+    x="70"
+    y="70"
+    width="380"
+    height="220"
+    rx="28"
+    fill="none"
+    stroke="#B98DFF"
+    stroke-opacity="0.35"
+  />
+  <rect x="108" y="98" width="94" height="144" rx="26" fill="#1B1738"/>
+  <rect x="318" y="98" width="94" height="144" rx="26" fill="#1B1738"/>
+  <circle cx="155" cy="124" r="18" fill="#D8B9FF"/>
+  <circle cx="365" cy="124" r="18" fill="#D8B9FF"/>
+  <path d="M134 176c10-20 18-28 30-28 12 0 20 8 30 28" fill="#7138D8"/>
+  <path d="M344 176c10-20 18-28 30-28 12 0 20 8 30 28" fill="#7138D8"/>
+  <rect x="144" y="188" width="22" height="52" rx="10" fill="url(#cg)"/>
+  <rect x="354" y="188" width="22" height="52" rx="10" fill="url(#cg)"/>
+  <path
+    d="M214 198c22-30 48-44 78-44s56 14 78 44"
+    fill="none"
+    stroke="#A56BFF"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <circle cx="260" cy="124" r="16" fill="#F5F0FF"/>
+  <rect x="247" y="142" width="26" height="66" rx="13" fill="#A56BFF"/>
+  <text
+    x="155"
+    y="315"
+    fill="#F5F0FF"
+    font-size="20"
+    font-family="Inter, Arial, sans-serif"
+  >
+    Komunitas kompetitif
+  </text>
+</svg>

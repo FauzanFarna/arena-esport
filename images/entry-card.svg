@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260">
+  <defs>
+    <linearGradient id="eg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7138D8"/>
+      <stop offset="100%" stop-color="#A56BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="260" rx="28" fill="#131028"/>
+  <rect
+    x="28"
+    y="28"
+    width="464"
+    height="204"
+    rx="24"
+    fill="none"
+    stroke="#B98DFF"
+    stroke-opacity="0.35"
+  />
+  <circle cx="420" cy="76" r="54" fill="#A56BFF" opacity="0.14"/>
+  <circle cx="118" cy="188" r="68" fill="#7138D8" opacity="0.12"/>
+  <rect x="60" y="60" width="150" height="140" rx="24" fill="url(#eg)" opacity="0.92"/>
+  <text
+    x="90"
+    y="118"
+    fill="#F5F0FF"
+    font-size="44"
+    font-family="Space Grotesk, Arial, sans-serif"
+    font-weight="700"
+  >
+    AE
+  </text>
+  <text
+    x="236"
+    y="100"
+    fill="#D8B9FF"
+    font-size="18"
+    font-family="Inter, Arial, sans-serif"
+  >
+    Ringkasan kompetisi
+  </text>
+  <text
+    x="236"
+    y="138"
+    fill="#F5F0FF"
+    font-size="32"
+    font-family="Space Grotesk, Arial, sans-serif"
+    font-weight="700"
+  >
+    Pendaftaran Tim
+  </text>
+  <text
+    x="236"
+    y="172"
+    fill="#B8A0E8"
+    font-size="16"
+    font-family="Inter, Arial, sans-serif"
+  >
+    Data turnamen, pemain, dan jadwal
+  </text>
+</svg>

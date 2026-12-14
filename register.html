@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <meta
+    name="description"
+    content="Formulir pendaftaran tim Arena Esports."
+  >
+  <title>Arena Esports | Pendaftaran Tim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="pendaftaran">
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="index.html" aria-label="Arena Esports">
+        <img src="images/arena-mark.svg" alt="" class="brand-mark">
+        <span class="brand-text">
+          <strong>Arena Esports</strong>
+          <small>Pusat Turnamen Digital</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-label="Buka navigasi"
+        aria-expanded="false"
+        aria-controls="menu-utama"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="menu-utama" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="tournament.html">Turnamen</a>
+        <a class="nav-link" href="tournament.html#jadwal">Jadwal</a>
+        <a class="nav-link" href="tournament.html#peserta">Peserta</a>
+        <a class="nav-button active-button" href="register.html">
+          Pendaftaran Tim
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="page-hero register-page-hero">
+      <div class="shell page-hero-shell">
+        <div class="page-hero-copy">
+          <p class="kicker">FORMULIR TIM</p>
+          <h1>Lengkapi data tim untuk ikut <span>bertanding</span></h1>
+          <p>
+            Isi data kompetisi, ketua tim, dan anggota pemain sesuai format
+            yang diminta pada formulir di bawah ini.
+          </p>
+        </div>
+
+        <div class="page-hero-panel">
+          <span class="mono-label">PENDAFTARAN DIGITAL</span>
+          <strong>LocalStorage Aktif</strong>
+          <small>Data pendaftaran tersimpan pada browser ini.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section-block">
+      <div class="register-layout">
+        <div class="register-form-card">
+          <div class="form-card-head">
+            <p class="kicker">PENDAFTARAN TIM</p>
+            <h2>Isi formulir secara <span>lengkap</span></h2>
+          </div>
+
+          <div class="form-alert hidden" id="pesan-form" role="alert"></div>
+
+          <form id="form-pendaftaran" novalidate>
+            <fieldset class="form-section">
+              <legend>Pilih Kompetisi</legend>
+
+              <label class="form-control" for="pilih-turnamen">
+                <span>Turnamen yang diikuti *</span>
+                <select id="pilih-turnamen" name="turnamen" required>
+                  <option value="">Pilih turnamen</option>
+                </select>
+                <small class="field-error" data-error-for="turnamen"></small>
+              </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>Identitas Tim</legend>
+
+              <div class="form-grid">
+                <label class="form-control" for="nama-tim">
+                  <span>Nama tim *</span>
+                  <input
+                    id="nama-tim"
+                    name="namaTim"
+                    type="text"
+                    placeholder="Contoh: Garuda Force"
+                    minlength="3"
+                    maxlength="35"
+                    required
+                  >
+                  <small class="field-error" data-error-for="namaTim"></small>
+                </label>
+
+                <label class="form-control" for="asal-kota">
+                  <span>Asal kota *</span>
+                  <input
+                    id="asal-kota"
+                    name="asalKota"
+                    type="text"
+                    placeholder="Contoh: Serang"
+                    required
+                  >
+                  <small class="field-error" data-error-for="asalKota"></small>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>Ketua Tim</legend>
+
+              <div class="form-grid">
+                <label class="form-control" for="nama-ketua">
+                  <span>Nama lengkap ketua *</span>
+                  <input
+                    id="nama-ketua"
+                    name="namaKetua"
+                    type="text"
+                    placeholder="Nama ketua tim"
+                    required
+                  >
+                  <small class="field-error" data-error-for="namaKetua"></small>
+                </label>
+
+                <label class="form-control" for="email-ketua">
+                  <span>Email aktif *</span>
+                  <input
+                    id="email-ketua"
+                    name="email"
+                    type="email"
+                    placeholder="nama@email.com"
+                    required
+                  >
+                  <small class="field-error" data-error-for="email"></small>
+                </label>
+
+                <label class="form-control form-control-wide" for="telepon-ketua">
+                  <span>Nomor WhatsApp *</span>
+                  <input
+                    id="telepon-ketua"
+                    name="telepon"
+                    type="tel"
+                    inputmode="numeric"
+                    placeholder="08xxxxxxxxxx"
+                    maxlength="15"
+                    required
+                  >
+                  <small class="field-hint">
+                    Gunakan 10–15 angka tanpa spasi atau tanda hubung.
+                  </small>
+                  <small class="field-error" data-error-for="telepon"></small>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend>Anggota Tim</legend>
+              <p class="member-instruction" id="petunjuk-anggota">
+                Pilih turnamen terlebih dahulu untuk menampilkan jumlah anggota.
+              </p>
+              <div class="member-grid" id="kolom-anggota">
+                <p class="member-placeholder">
+                  Kolom anggota akan muncul setelah turnamen dipilih.
+                </p>
+              </div>
+              <small class="field-error" data-error-for="anggota"></small>
+            </fieldset>
+
+            <label class="consent-box" for="persetujuan">
+              <input
+                id="persetujuan"
+                name="persetujuan"
+                type="checkbox"
+                required
+              >
+              <span>
+                Saya memastikan bahwa seluruh data tim benar dan siap mengikuti
+                ketentuan turnamen.
+              </span>
+            </label>
+            <small class="field-error" data-error-for="persetujuan"></small>
+
+            <button class="button button-primary submit-full" type="submit">
+              Kirim Pendaftaran Tim
+            </button>
+          </form>
+
+          <section
+            class="success-card hidden"
+            id="hasil-pendaftaran"
+            aria-live="polite"
+          >
+            <span class="success-badge">✓</span>
+            <p class="kicker">PENDAFTARAN BERHASIL</p>
+            <h2>Data tim berhasil <span>disimpan</span></h2>
+            <p id="ringkasan-sukses"></p>
+            <a class="button button-secondary" href="tournament.html#peserta">
+              Lihat Daftar Peserta
+            </a>
+          </section>
+        </div>
+
+        <aside class="register-side-card">
+          <div class="summary-card">
+            <div class="summary-visual">
+              <img
+                src="images/entry-card.svg"
+                alt="Panel informasi pendaftaran Arena Esports"
+              >
+            </div>
+
+            <div class="summary-body">
+              <span class="mono-label">RINGKASAN KOMPETISI</span>
+              <h3 id="ringkasan-turnamen">Belum dipilih</h3>
+
+              <div class="summary-row">
+                <span>Cabang game</span>
+                <strong id="ringkasan-game">—</strong>
+              </div>
+
+              <div class="summary-row">
+                <span>Jumlah pemain</span>
+                <strong id="ringkasan-jumlah">—</strong>
+              </div>
+
+              <div class="summary-row">
+                <span>Biaya pendaftaran</span>
+                <strong id="ringkasan-biaya">Rp0</strong>
+              </div>
+
+              <div class="summary-row">
+                <span>Jadwal pertandingan</span>
+                <strong id="ringkasan-jadwal">—</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="notice-card">
+            <strong>Catatan penting</strong>
+            <p>
+              Project ini tidak menggunakan backend dan tidak memiliki sistem
+              pembayaran online. Data disimpan secara lokal di browser.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <img src="images/arena-mark.svg" alt="" class="brand-mark">
+          <span class="brand-text">
+            <strong>Arena Esports</strong>
+            <small>Pusat Turnamen Digital</small>
+          </span>
+        </a>
+        <p class="footer-text">
+          Website pengelolaan turnamen e-sport yang mendukung informasi
+          pertandingan, peserta, dan pendaftaran tim.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navigasi</h3>
+        <a href="index.html">Beranda</a>
+        <a href="tournament.html">Turnamen</a>
+        <a href="register.html">Pendaftaran Tim</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Keterangan</h3>
+        <span class="mono-label">Validasi form aktif pada halaman ini.</span>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© 2026 Arena Esports</span>
+    </div>
+  </footer>
+</body>
+</html>
